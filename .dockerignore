@@ -1,0 +1,10 @@
+.git
+.env
+.venv
+__pycache__
+*.py[cod]
+*.db
+.pytest_cache
+.DS_Store
+*.ipynb
+*.csv
